@@ -1,10 +1,15 @@
-head	1.25;
+head	1.26;
 access;
 symbols;
 locks
-	rjs:1.25; strict;
+	rjs:1.26; strict;
 comment	@# @;
 
+
+1.26
+date	2026.12.05.14.19.33;	author rjs;	state Exp;
+branches;
+next	1.25;
 
 1.25
 date	2026.12.03.10.56.53;	author rjs;	state Exp;
@@ -137,7 +142,7 @@ desc
 @
 
 
-1.25
+1.26
 log
 @.
 @
@@ -737,7 +742,29 @@ text
 <p><a href="https://youtu.be/jghZXlAOr6k" target="_blank">https://youtu.be/jghZXlAOr6k</a></p>
 <p>Aula 39 - Parte 05/05 - Bacharelado em Estatística</p>
 <p><a href="https://youtu.be/OAUb3TYASuQ" target="_blank">https://youtu.be/OAUb3TYASuQ</a></p>
+
+<br>
+<p>Aula 40 no YouTube!</p>
+<p>Aula 40 - Parte 01/05 - Bacharelado em Estatística</p>
+<p><a href="https://youtu.be/fvcJi9kUrgQ" target="_blank">https://youtu.be/fvcJi9kUrgQ</a></p>
+<p>Aula 40 - Parte 02/05 - Bacharelado em Estatística</p>
+<p><a href="https://youtu.be/4ulvGnyIuro" target="_blank">https://youtu.be/4ulvGnyIuro</a></p>
+<p>Aula 40 - Parte 03/05 - Bacharelado em Estatística</p>
+<p><a href="https://youtu.be/SIWAyY_9pNQ" target="_blank">https://youtu.be/SIWAyY_9pNQ</a></p>
+<p>Aula 40 - Parte 04/05 - Bacharelado em Estatística</p>
+<p><a href="https://youtu.be/uH-2Vwcud-I" target="_blank">https://youtu.be/uH-2Vwcud-I</a></p>
+<p>Aula 40 - Parte 05/05 - Bacharelado em Estatística</p>
+<p><a href="https://youtu.be/alyJPfZTR2I" target="_blank">https://youtu.be/alyJPfZTR2I</a></p>
 </font>
+@
+
+
+1.25
+log
+@.
+@
+text
+@d596 13
 @
 
 
